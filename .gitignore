@@ -1,0 +1,9 @@
+/target
+AGENTS.md
+
+# Local tooling
+.agents/
+
+# Misc
+.direnv/
+*.log
