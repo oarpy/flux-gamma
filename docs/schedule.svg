@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Inter, 'Adwaita Sans', 'Segoe UI', system-ui, sans-serif">
+<title>flux-gamma: the colour of each temperature, and one day of the schedule</title>
+<defs>
+<linearGradient id="scale">
+<stop offset="0.0000" stop-color="#ff3100"/>
+<stop offset="0.0111" stop-color="#ff4100"/>
+<stop offset="0.0222" stop-color="#ff4e00"/>
+<stop offset="0.0333" stop-color="#ff5900"/>
+<stop offset="0.0444" stop-color="#ff6300"/>
+<stop offset="0.0556" stop-color="#ff6c00"/>
+<stop offset="0.0667" stop-color="#ff7500"/>
+<stop offset="0.0778" stop-color="#ff7c00"/>
+<stop offset="0.0889" stop-color="#ff8300"/>
+<stop offset="0.1000" stop-color="#ff8a00"/>
+<stop offset="0.1111" stop-color="#ff9012"/>
+<stop offset="0.1222" stop-color="#ff9522"/>
+<stop offset="0.1333" stop-color="#ff9b2d"/>
+<stop offset="0.1444" stop-color="#ffa037"/>
+<stop offset="0.1556" stop-color="#ffa440"/>
+<stop offset="0.1667" stop-color="#ffa948"/>
+<stop offset="0.1778" stop-color="#ffad50"/>
+<stop offset="0.1889" stop-color="#ffb158"/>
+<stop offset="0.2000" stop-color="#ffb55f"/>
+<stop offset="0.2111" stop-color="#ffb966"/>
+<stop offset="0.2222" stop-color="#ffbd6d"/>
+<stop offset="0.2333" stop-color="#ffc073"/>
+<stop offset="0.2444" stop-color="#ffc379"/>
+<stop offset="0.2556" stop-color="#ffc67f"/>
+<stop offset="0.2667" stop-color="#ffc985"/>
+<stop offset="0.2778" stop-color="#ffcc8b"/>
+<stop offset="0.2889" stop-color="#ffcf91"/>
+<stop offset="0.3000" stop-color="#ffd196"/>
+<stop offset="0.3111" stop-color="#ffd49b"/>
+<stop offset="0.3222" stop-color="#ffd6a0"/>
+<stop offset="0.3333" stop-color="#ffd9a5"/>
+<stop offset="0.3444" stop-color="#ffdbaa"/>
+<stop offset="0.3556" stop-color="#ffddaf"/>
+<stop offset="0.3667" stop-color="#ffdfb3"/>
+<stop offset="0.3778" stop-color="#ffe1b8"/>
+<stop offset="0.3889" stop-color="#ffe3bc"/>
+<stop offset="0.4000" stop-color="#ffe5c0"/>
+<stop offset="0.4111" stop-color="#ffe7c4"/>
+<stop offset="0.4222" stop-color="#ffe9c8"/>
+<stop offset="0.4333" stop-color="#ffeacc"/>
+<stop offset="0.4444" stop-color="#ffecd0"/>
+<stop offset="0.4556" stop-color="#ffeed4"/>
+<stop offset="0.4667" stop-color="#ffefd7"/>
+<stop offset="0.4778" stop-color="#fff1db"/>
+<stop offset="0.4889" stop-color="#fff2de"/>
+<stop offset="0.5000" stop-color="#fff3e2"/>
+<stop offset="0.5111" stop-color="#fff5e5"/>
+<stop offset="0.5222" stop-color="#fff6e8"/>
+<stop offset="0.5333" stop-color="#fff7eb"/>
+<stop offset="0.5444" stop-color="#fff8ee"/>
+<stop offset="0.5556" stop-color="#fffaf1"/>
+<stop offset="0.5667" stop-color="#fffbf4"/>
+<stop offset="0.5778" stop-color="#fffcf7"/>
+<stop offset="0.5889" stop-color="#fffdfa"/>
+<stop offset="0.6000" stop-color="#fffefc"/>
+<stop offset="0.6111" stop-color="#ffffff"/>
+<stop offset="0.6222" stop-color="#fcfdff"/>
+<stop offset="0.6333" stop-color="#fafcff"/>
+<stop offset="0.6444" stop-color="#f8faff"/>
+<stop offset="0.6556" stop-color="#f5f9ff"/>
+<stop offset="0.6667" stop-color="#f3f8ff"/>
+<stop offset="0.6778" stop-color="#f1f6ff"/>
+<stop offset="0.6889" stop-color="#eff5ff"/>
+<stop offset="0.7000" stop-color="#edf4ff"/>
+<stop offset="0.7111" stop-color="#ebf3ff"/>
+<stop offset="0.7222" stop-color="#eaf2ff"/>
+<stop offset="0.7333" stop-color="#e8f1ff"/>
+<stop offset="0.7444" stop-color="#e6efff"/>
+<stop offset="0.7556" stop-color="#e5eeff"/>
+<stop offset="0.7667" stop-color="#e3edff"/>
+<stop offset="0.7778" stop-color="#e2ecff"/>
+<stop offset="0.7889" stop-color="#e0ecff"/>
+<stop offset="0.8000" stop-color="#dfebff"/>
+<stop offset="0.8111" stop-color="#ddeaff"/>
+<stop offset="0.8222" stop-color="#dce9ff"/>
+<stop offset="0.8333" stop-color="#dbe8ff"/>
+<stop offset="0.8444" stop-color="#dae7ff"/>
+<stop offset="0.8556" stop-color="#d8e6ff"/>
+<stop offset="0.8667" stop-color="#d7e6ff"/>
+<stop offset="0.8778" stop-color="#d6e5ff"/>
+<stop offset="0.8889" stop-color="#d5e4ff"/>
+<stop offset="0.9000" stop-color="#d4e4ff"/>
+<stop offset="0.9111" stop-color="#d3e3ff"/>
+<stop offset="0.9222" stop-color="#d2e2ff"/>
+<stop offset="0.9333" stop-color="#d1e2ff"/>
+<stop offset="0.9444" stop-color="#d0e1ff"/>
+<stop offset="0.9556" stop-color="#cfe0ff"/>
+<stop offset="0.9667" stop-color="#cee0ff"/>
+<stop offset="0.9778" stop-color="#cddfff"/>
+<stop offset="0.9889" stop-color="#cddfff"/>
+<stop offset="1.0000" stop-color="#ccdeff"/>
+</linearGradient>
+<linearGradient id="day" gradientUnits="userSpaceOnUse" x1="70" x2="950" y1="0" y2="0">
+<stop offset="0.0000" stop-color="#ffcc8b"/>
+<stop offset="0.0069" stop-color="#ffcc8b"/>
+<stop offset="0.0139" stop-color="#ffcc8b"/>
+<stop offset="0.0208" stop-color="#ffcc8b"/>
+<stop offset="0.0278" stop-color="#ffcc8b"/>
+<stop offset="0.0347" stop-color="#ffcc8b"/>
+<stop offset="0.0417" stop-color="#ffcc8b"/>
+<stop offset="0.0486" stop-color="#ffcc8b"/>
+<stop offset="0.0556" stop-color="#ffcc8b"/>
+<stop offset="0.0625" stop-color="#ffcc8b"/>
+<stop offset="0.0694" stop-color="#ffcc8b"/>
+<stop offset="0.0764" stop-color="#ffcc8b"/>
+<stop offset="0.0833" stop-color="#ffcc8b"/>
+<stop offset="0.0903" stop-color="#ffcc8b"/>
+<stop offset="0.0972" stop-color="#ffcc8b"/>
+<stop offset="0.1042" stop-color="#ffcc8b"/>
+<stop offset="0.1111" stop-color="#ffcc8b"/>
+<stop offset="0.1181" stop-color="#ffcc8b"/>
+<stop offset="0.1250" stop-color="#ffcc8b"/>
+<stop offset="0.1319" stop-color="#ffcc8b"/>
+<stop offset="0.1389" stop-color="#ffcc8b"/>
+<stop offset="0.1458" stop-color="#ffcc8b"/>
+<stop offset="0.1528" stop-color="#ffcc8b"/>
+<stop offset="0.1597" stop-color="#ffcc8b"/>
+<stop offset="0.1667" stop-color="#ffcc8b"/>
+<stop offset="0.1736" stop-color="#ffcc8b"/>
+<stop offset="0.1806" stop-color="#ffcc8b"/>
+<stop offset="0.1875" stop-color="#ffcc8b"/>
+<stop offset="0.1944" stop-color="#ffcc8b"/>
+<stop offset="0.2014" stop-color="#ffcc8b"/>
+<stop offset="0.2083" stop-color="#ffcc8b"/>
+<stop offset="0.2153" stop-color="#ffcc8b"/>
+<stop offset="0.2222" stop-color="#ffcc8b"/>
+<stop offset="0.2292" stop-color="#ffcc8b"/>
+<stop offset="0.2361" stop-color="#ffcc8b"/>
+<stop offset="0.2431" stop-color="#ffcc8b"/>
+<stop offset="0.2500" stop-color="#ffcc8b"/>
+<stop offset="0.2569" stop-color="#ffcd8d"/>
+<stop offset="0.2639" stop-color="#ffd6a0"/>
+<stop offset="0.2708" stop-color="#ffe5c1"/>
+<stop offset="0.2778" stop-color="#fff5e6"/>
+<stop offset="0.2847" stop-color="#fffffe"/>
+<stop offset="0.2917" stop-color="#ffffff"/>
+<stop offset="0.2986" stop-color="#ffffff"/>
+<stop offset="0.3056" stop-color="#ffffff"/>
+<stop offset="0.3125" stop-color="#ffffff"/>
+<stop offset="0.3194" stop-color="#ffffff"/>
+<stop offset="0.3264" stop-color="#ffffff"/>
+<stop offset="0.3333" stop-color="#ffffff"/>
+<stop offset="0.3403" stop-color="#ffffff"/>
+<stop offset="0.3472" stop-color="#ffffff"/>
+<stop offset="0.3542" stop-color="#ffffff"/>
+<stop offset="0.3611" stop-color="#ffffff"/>
+<stop offset="0.3681" stop-color="#ffffff"/>
+<stop offset="0.3750" stop-color="#ffffff"/>
+<stop offset="0.3819" stop-color="#ffffff"/>
+<stop offset="0.3889" stop-color="#ffffff"/>
+<stop offset="0.3958" stop-color="#ffffff"/>
+<stop offset="0.4028" stop-color="#ffffff"/>
+<stop offset="0.4097" stop-color="#ffffff"/>
+<stop offset="0.4167" stop-color="#ffffff"/>
+<stop offset="0.4236" stop-color="#ffffff"/>
+<stop offset="0.4306" stop-color="#ffffff"/>
+<stop offset="0.4375" stop-color="#ffffff"/>
+<stop offset="0.4444" stop-color="#ffffff"/>
+<stop offset="0.4514" stop-color="#ffffff"/>
+<stop offset="0.4583" stop-color="#ffffff"/>
+<stop offset="0.4653" stop-color="#ffffff"/>
+<stop offset="0.4722" stop-color="#ffffff"/>
+<stop offset="0.4792" stop-color="#ffffff"/>
+<stop offset="0.4861" stop-color="#ffffff"/>
+<stop offset="0.4931" stop-color="#ffffff"/>
+<stop offset="0.5000" stop-color="#ffffff"/>
+<stop offset="0.5069" stop-color="#ffffff"/>
+<stop offset="0.5139" stop-color="#ffffff"/>
+<stop offset="0.5208" stop-color="#ffffff"/>
+<stop offset="0.5278" stop-color="#ffffff"/>
+<stop offset="0.5347" stop-color="#ffffff"/>
+<stop offset="0.5417" stop-color="#ffffff"/>
+<stop offset="0.5486" stop-color="#ffffff"/>
+<stop offset="0.5556" stop-color="#ffffff"/>
+<stop offset="0.5625" stop-color="#ffffff"/>
+<stop offset="0.5694" stop-color="#ffffff"/>
+<stop offset="0.5764" stop-color="#ffffff"/>
+<stop offset="0.5833" stop-color="#ffffff"/>
+<stop offset="0.5903" stop-color="#ffffff"/>
+<stop offset="0.5972" stop-color="#ffffff"/>
+<stop offset="0.6042" stop-color="#ffffff"/>
+<stop offset="0.6111" stop-color="#ffffff"/>
+<stop offset="0.6181" stop-color="#ffffff"/>
+<stop offset="0.6250" stop-color="#ffffff"/>
+<stop offset="0.6319" stop-color="#ffffff"/>
+<stop offset="0.6389" stop-color="#ffffff"/>
+<stop offset="0.6458" stop-color="#ffffff"/>
+<stop offset="0.6528" stop-color="#ffffff"/>
+<stop offset="0.6597" stop-color="#ffffff"/>
+<stop offset="0.6667" stop-color="#ffffff"/>
+<stop offset="0.6736" stop-color="#ffffff"/>
+<stop offset="0.6806" stop-color="#ffffff"/>
+<stop offset="0.6875" stop-color="#ffffff"/>
+<stop offset="0.6944" stop-color="#ffffff"/>
+<stop offset="0.7014" stop-color="#ffffff"/>
+<stop offset="0.7083" stop-color="#ffffff"/>
+<stop offset="0.7153" stop-color="#ffffff"/>
+<stop offset="0.7222" stop-color="#ffffff"/>
+<stop offset="0.7292" stop-color="#ffffff"/>
+<stop offset="0.7361" stop-color="#ffffff"/>
+<stop offset="0.7431" stop-color="#ffffff"/>
+<stop offset="0.7500" stop-color="#ffffff"/>
+<stop offset="0.7569" stop-color="#ffffff"/>
+<stop offset="0.7639" stop-color="#ffffff"/>
+<stop offset="0.7708" stop-color="#fffbf6"/>
+<stop offset="0.7778" stop-color="#ffeed5"/>
+<stop offset="0.7847" stop-color="#ffdeaf"/>
+<stop offset="0.7917" stop-color="#ffd194"/>
+<stop offset="0.7986" stop-color="#ffcc8b"/>
+<stop offset="0.8056" stop-color="#ffcc8b"/>
+<stop offset="0.8125" stop-color="#ffcc8b"/>
+<stop offset="0.8194" stop-color="#ffcc8b"/>
+<stop offset="0.8264" stop-color="#ffcc8b"/>
+<stop offset="0.8333" stop-color="#ffcc8b"/>
+<stop offset="0.8403" stop-color="#ffcc8b"/>
+<stop offset="0.8472" stop-color="#ffcc8b"/>
+<stop offset="0.8542" stop-color="#ffcc8b"/>
+<stop offset="0.8611" stop-color="#ffcc8b"/>
+<stop offset="0.8681" stop-color="#ffcc8b"/>
+<stop offset="0.8750" stop-color="#ffcc8b"/>
+<stop offset="0.8819" stop-color="#ffcc8b"/>
+<stop offset="0.8889" stop-color="#ffcc8b"/>
+<stop offset="0.8958" stop-color="#ffcc8b"/>
+<stop offset="0.9028" stop-color="#ffcc8b"/>
+<stop offset="0.9097" stop-color="#ffcc8b"/>
+<stop offset="0.9167" stop-color="#ffcc8b"/>
+<stop offset="0.9236" stop-color="#ffcc8b"/>
+<stop offset="0.9306" stop-color="#ffcc8b"/>
+<stop offset="0.9375" stop-color="#ffcc8b"/>
+<stop offset="0.9444" stop-color="#ffcc8b"/>
+<stop offset="0.9514" stop-color="#ffcc8b"/>
+<stop offset="0.9583" stop-color="#ffcc8b"/>
+<stop offset="0.9653" stop-color="#ffcc8b"/>
+<stop offset="0.9722" stop-color="#ffcc8b"/>
+<stop offset="0.9792" stop-color="#ffcc8b"/>
+<stop offset="0.9861" stop-color="#ffcc8b"/>
+<stop offset="0.9931" stop-color="#ffcc8b"/>
+<stop offset="1.0000" stop-color="#ffcc8b"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="520" rx="18" fill="#14141f"/>
+<text x="70" y="44" font-size="15" font-weight="600" fill="#cdd6f4">Colour temperature</text>
+<text x="950" y="44" font-size="12" fill="#9399b2" text-anchor="end">what white becomes at each temperature</text>
+<rect x="70" y="60" width="880" height="44" rx="10" fill="url(#scale)"/>
+<text x="70.0" y="124" font-size="11" fill="#9399b2" text-anchor="middle">1000 K</text>
+<text x="167.8" y="124" font-size="11" fill="#9399b2" text-anchor="middle">2000 K</text>
+<text x="265.6" y="124" font-size="11" fill="#9399b2" text-anchor="middle">3000 K</text>
+<text x="363.3" y="124" font-size="11" fill="#9399b2" text-anchor="middle">4000 K</text>
+<text x="461.1" y="124" font-size="11" fill="#9399b2" text-anchor="middle">5000 K</text>
+<text x="558.9" y="124" font-size="11" fill="#9399b2" text-anchor="middle">6000 K</text>
+<text x="656.7" y="124" font-size="11" fill="#9399b2" text-anchor="middle">7000 K</text>
+<text x="754.4" y="124" font-size="11" fill="#9399b2" text-anchor="middle">8000 K</text>
+<text x="852.2" y="124" font-size="11" fill="#9399b2" text-anchor="middle">9000 K</text>
+<text x="950.0" y="124" font-size="11" fill="#9399b2" text-anchor="middle">10000 K</text>
+<line x1="314.4" x2="314.4" y1="56" y2="108" stroke="#11111b" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="314.4" y="142" font-size="11" font-weight="600" fill="#cdd6f4" text-anchor="middle">night</text>
+<line x1="607.8" x2="607.8" y1="56" y2="108" stroke="#11111b" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="607.8" y="142" font-size="11" font-weight="600" fill="#cdd6f4" text-anchor="middle">neutral</text>
+<text x="70" y="190" font-size="15" font-weight="600" fill="#cdd6f4">One day of the schedule</text>
+<text x="950" y="190" font-size="12" fill="#9399b2" text-anchor="end">Moscow (55.75, 37.62), 20 March 2026, day 6500 K, night 3500 K</text>
+<rect x="294.3" y="222" width="28.1" height="198" fill="#cba6f7" fill-opacity="0.10"/>
+<text x="308.3" y="216" font-size="11" fill="#9399b2" text-anchor="middle">06:07–06:53</text>
+<rect x="744.1" y="222" width="28.7" height="198" fill="#cba6f7" fill-opacity="0.10"/>
+<text x="758.4" y="216" font-size="11" fill="#9399b2" text-anchor="middle">18:23–19:10</text>
+<line x1="70" x2="950" y1="420.0" y2="420.0" stroke="#313244"/>
+<text x="60" y="424.0" font-size="11" fill="#9399b2" text-anchor="end">3000 K</text>
+<line x1="70" x2="950" y1="372.5" y2="372.5" stroke="#313244"/>
+<text x="60" y="376.5" font-size="11" fill="#9399b2" text-anchor="end">4000 K</text>
+<line x1="70" x2="950" y1="325.0" y2="325.0" stroke="#313244"/>
+<text x="60" y="329.0" font-size="11" fill="#9399b2" text-anchor="end">5000 K</text>
+<line x1="70" x2="950" y1="277.5" y2="277.5" stroke="#313244"/>
+<text x="60" y="281.5" font-size="11" fill="#9399b2" text-anchor="end">6000 K</text>
+<line x1="70" x2="950" y1="230.0" y2="230.0" stroke="#313244"/>
+<text x="60" y="234.0" font-size="11" fill="#9399b2" text-anchor="end">7000 K</text>
+<polyline points="70.0,396.2 72.4,396.2 74.9,396.2 77.3,396.2 79.8,396.2 82.2,396.2 84.7,396.2 87.1,396.2 89.6,396.2 92.0,396.2 94.4,396.2 96.9,396.2 99.3,396.2 101.8,396.2 104.2,396.2 106.7,396.2 109.1,396.2 111.6,396.2 114.0,396.2 116.4,396.2 118.9,396.2 121.3,396.2 123.8,396.2 126.2,396.2 128.7,396.2 131.1,396.2 133.6,396.2 136.0,396.2 138.4,396.2 140.9,396.2 143.3,396.2 145.8,396.2 148.2,396.2 150.7,396.2 153.1,396.2 155.6,396.2 158.0,396.2 160.4,396.2 162.9,396.2 165.3,396.2 167.8,396.2 170.2,396.2 172.7,396.2 175.1,396.2 177.6,396.2 180.0,396.2 182.4,396.2 184.9,396.2 187.3,396.2 189.8,396.2 192.2,396.2 194.7,396.2 197.1,396.2 199.6,396.2 202.0,396.2 204.4,396.2 206.9,396.2 209.3,396.2 211.8,396.2 214.2,396.2 216.7,396.2 219.1,396.2 221.6,396.2 224.0,396.2 226.4,396.2 228.9,396.2 231.3,396.2 233.8,396.2 236.2,396.2 238.7,396.2 241.1,396.2 243.6,396.2 246.0,396.2 248.4,396.2 250.9,396.2 253.3,396.2 255.8,396.2 258.2,396.2 260.7,396.2 263.1,396.2 265.6,396.2 268.0,396.2 270.4,396.2 272.9,396.2 275.3,396.2 277.8,396.2 280.2,396.2 282.7,396.2 285.1,396.2 287.6,396.2 290.0,396.2 292.4,396.2 294.9,395.9 297.3,392.8 299.8,386.8 302.2,377.9 304.7,366.1 307.1,351.5 309.6,334.2 312.0,314.6 314.4,294.2 316.9,274.9 319.3,260.1 321.8,253.8 324.2,253.8 326.7,253.8 329.1,253.8 331.6,253.8 334.0,253.8 336.4,253.8 338.9,253.8 341.3,253.8 343.8,253.8 346.2,253.8 348.7,253.8 351.1,253.8 353.6,253.8 356.0,253.8 358.4,253.8 360.9,253.8 363.3,253.8 365.8,253.8 368.2,253.8 370.7,253.8 373.1,253.8 375.6,253.8 378.0,253.8 380.4,253.8 382.9,253.8 385.3,253.8 387.8,253.8 390.2,253.8 392.7,253.8 395.1,253.8 397.6,253.8 400.0,253.8 402.4,253.8 404.9,253.8 407.3,253.8 409.8,253.8 412.2,253.8 414.7,253.8 417.1,253.8 419.6,253.8 422.0,253.8 424.4,253.8 426.9,253.8 429.3,253.8 431.8,253.8 434.2,253.8 436.7,253.8 439.1,253.8 441.6,253.8 444.0,253.8 446.4,253.8 448.9,253.8 451.3,253.8 453.8,253.8 456.2,253.8 458.7,253.8 461.1,253.8 463.6,253.8 466.0,253.8 468.4,253.8 470.9,253.8 473.3,253.8 475.8,253.8 478.2,253.8 480.7,253.8 483.1,253.8 485.6,253.8 488.0,253.8 490.4,253.8 492.9,253.8 495.3,253.8 497.8,253.8 500.2,253.8 502.7,253.8 505.1,253.8 507.6,253.8 510.0,253.8 512.4,253.8 514.9,253.8 517.3,253.8 519.8,253.8 522.2,253.8 524.7,253.8 527.1,253.8 529.6,253.8 532.0,253.8 534.4,253.8 536.9,253.8 539.3,253.8 541.8,253.8 544.2,253.8 546.7,253.8 549.1,253.8 551.6,253.8 554.0,253.8 556.4,253.8 558.9,253.8 561.3,253.8 563.8,253.8 566.2,253.8 568.7,253.8 571.1,253.8 573.6,253.8 576.0,253.8 578.4,253.8 580.9,253.8 583.3,253.8 585.8,253.8 588.2,253.8 590.7,253.8 593.1,253.8 595.6,253.8 598.0,253.8 600.4,253.8 602.9,253.8 605.3,253.8 607.8,253.8 610.2,253.8 612.7,253.8 615.1,253.8 617.6,253.8 620.0,253.8 622.4,253.8 624.9,253.8 627.3,253.8 629.8,253.8 632.2,253.8 634.7,253.8 637.1,253.8 639.6,253.8 642.0,253.8 644.4,253.8 646.9,253.8 649.3,253.8 651.8,253.8 654.2,253.8 656.7,253.8 659.1,253.8 661.6,253.8 664.0,253.8 666.4,253.8 668.9,253.8 671.3,253.8 673.8,253.8 676.2,253.8 678.7,253.8 681.1,253.8 683.6,253.8 686.0,253.8 688.4,253.8 690.9,253.8 693.3,253.8 695.8,253.8 698.2,253.8 700.7,253.8 703.1,253.8 705.6,253.8 708.0,253.8 710.4,253.8 712.9,253.8 715.3,253.8 717.8,253.8 720.2,253.8 722.7,253.8 725.1,253.8 727.6,253.8 730.0,253.8 732.4,253.8 734.9,253.8 737.3,253.8 739.8,253.8 742.2,253.8 744.7,254.3 747.1,262.9 749.6,278.9 752.0,298.6 754.4,319.0 756.9,338.1 759.3,354.8 761.8,368.8 764.2,379.9 766.7,388.2 769.1,393.6 771.6,396.1 774.0,396.2 776.4,396.2 778.9,396.2 781.3,396.2 783.8,396.2 786.2,396.2 788.7,396.2 791.1,396.2 793.6,396.2 796.0,396.2 798.4,396.2 800.9,396.2 803.3,396.2 805.8,396.2 808.2,396.2 810.7,396.2 813.1,396.2 815.6,396.2 818.0,396.2 820.4,396.2 822.9,396.2 825.3,396.2 827.8,396.2 830.2,396.2 832.7,396.2 835.1,396.2 837.6,396.2 840.0,396.2 842.4,396.2 844.9,396.2 847.3,396.2 849.8,396.2 852.2,396.2 854.7,396.2 857.1,396.2 859.6,396.2 862.0,396.2 864.4,396.2 866.9,396.2 869.3,396.2 871.8,396.2 874.2,396.2 876.7,396.2 879.1,396.2 881.6,396.2 884.0,396.2 886.4,396.2 888.9,396.2 891.3,396.2 893.8,396.2 896.2,396.2 898.7,396.2 901.1,396.2 903.6,396.2 906.0,396.2 908.4,396.2 910.9,396.2 913.3,396.2 915.8,396.2 918.2,396.2 920.7,396.2 923.1,396.2 925.6,396.2 928.0,396.2 930.4,396.2 932.9,396.2 935.3,396.2 937.8,396.2 940.2,396.2 942.7,396.2 945.1,396.2 947.6,396.2 950.0,396.2" fill="none" stroke="url(#day)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="438" width="880" height="26" rx="8" fill="url(#day)"/>
+<text x="70.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">00:00</text>
+<text x="180.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">03:00</text>
+<text x="290.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">06:00</text>
+<text x="400.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">09:00</text>
+<text x="510.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">12:00</text>
+<text x="620.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">15:00</text>
+<text x="730.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">18:00</text>
+<text x="840.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">21:00</text>
+<text x="950.0" y="484" font-size="11" fill="#9399b2" text-anchor="middle">24:00</text>
+<text x="60" y="455" font-size="11" fill="#9399b2" text-anchor="end">screen</text>
+</svg>

@@ -9,6 +9,14 @@ On Hyprland only temperature and brightness take effect; a matrix is linear, so 
 inversion are accepted but have no effect there.
 The binary links only glibc.
 
+<p align="center">
+  <img src="docs/schedule.svg" alt="The colours flux-gamma gives white from 1000 to 10000 K, and a day in Moscow on 20 March with the schedule on: 3500 K at night, 6500 K by day, fading over about 45 minutes at dawn and dusk" width="860">
+</p>
+
+Above, the colour white takes at each temperature, and a day of the schedule as
+`flux-gamma location 55.75 37.62` and `flux-gamma auto on --night 3500` give it on the March
+equinox, worked out with the same equations as the daemon's.
+
 ## Usage
 
 ```sh
