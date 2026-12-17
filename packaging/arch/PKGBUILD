@@ -1,6 +1,6 @@
 # Maintainer: Adrian Rao
 pkgname=flux-gamma
-pkgver=0.7.1
+pkgver=0.8.0
 pkgrel=1
 pkgdesc='Display temperature, brightness and gamma over D-Bus on Wayland'
 arch=('x86_64')
